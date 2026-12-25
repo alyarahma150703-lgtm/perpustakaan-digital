@@ -1,3 +1,5 @@
-name = "sistem-perpustakaan-cloud"
-pages_build_output_dir = "./out"
+name = "perpustakaan-digital"
 compatibility_date = "2026-01-01"
+
+[assets]
+directory = "./out"
