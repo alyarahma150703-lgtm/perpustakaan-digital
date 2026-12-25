@@ -1,0 +1,5 @@
+project_id = "perpustakaan-digital"
+[auth]
+enable_signup = false
+[functions.drive]
+verify_jwt = false
